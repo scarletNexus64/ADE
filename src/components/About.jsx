@@ -102,14 +102,14 @@ const About = () => {
                 </p>
 
                 {/* Stats inline */}
-                <div className="grid grid-cols-3 gap-4 pt-6 border-t-2 border-primary-100">
+                <div className="grid grid-cols-1 xs:grid-cols-3 sm:grid-cols-3 gap-4 pt-6 border-t-2 border-primary-100">
                   {[
                     { value: '2020', label: 'Fondée en' },
                     { value: '15+', label: 'Partenaires' },
                     { value: '100%', label: 'Engagement' }
                   ].map((stat, index) => (
-                    <div key={index} className="text-center">
-                      <div className="text-2xl font-bold text-primary-600">{stat.value}</div>
+                    <div key={index} className="text-center py-2">
+                      <div className="text-xl sm:text-2xl font-bold text-primary-600">{stat.value}</div>
                       <div className="text-xs text-gray-600 mt-1">{stat.label}</div>
                     </div>
                   ))}

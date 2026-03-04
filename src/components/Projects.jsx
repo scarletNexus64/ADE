@@ -106,30 +106,30 @@ const Projects = () => {
 
         {/* Showcase */}
         <div
-          className={`grid md:grid-cols-2 gap-12 items-center max-w-6xl mx-auto transition-all duration-1000 delay-400 ${
+          className={`grid md:grid-cols-2 gap-8 md:gap-12 items-center max-w-6xl mx-auto transition-all duration-1000 delay-400 ${
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
           }`}
         >
           {/* Image */}
-          <div className="relative group">
-            <div className="absolute inset-0 bg-gradient-to-br from-primary-500 to-primary-600 rounded-3xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
+          <div className="relative group order-2 md:order-1">
+            <div className="absolute inset-0 bg-gradient-to-br from-primary-500 to-primary-600 rounded-2xl md:rounded-3xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
             <img
               src={flyerImage}
               alt="AED Flyer"
-              className="relative rounded-3xl shadow-2xl w-full transform group-hover:scale-105 transition-transform duration-500"
+              className="relative rounded-2xl md:rounded-3xl shadow-2xl w-full transform group-hover:scale-105 transition-transform duration-500"
             />
           </div>
 
           {/* Text */}
-          <div>
-            <h3 className="text-3xl md:text-4xl font-bold text-gray-900  mb-6">
+          <div className="order-1 md:order-2">
+            <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900  mb-4 md:mb-6">
               Notre Approche
             </h3>
-            <p className="text-lg text-gray-600  mb-8 leading-relaxed">
+            <p className="text-base sm:text-lg text-gray-600  mb-6 md:mb-8 leading-relaxed">
               Nous adoptons une démarche participative plaçant les communautés au cœur de nos interventions.
             </p>
 
-            <ul className="space-y-4">
+            <ul className="space-y-3 md:space-y-4">
               {[
                 'Répondre aux besoins réels des populations',
                 'Créer un impact durable et mesurable',
@@ -137,10 +137,10 @@ const Projects = () => {
                 'Promouvoir l\'autonomisation communautaire',
               ].map((item, index) => (
                 <li key={index} className="flex items-start gap-3">
-                  <span className="flex-shrink-0 w-6 h-6 bg-primary-500 text-white rounded-full flex items-center justify-center text-sm font-bold mt-0.5">
+                  <span className="flex-shrink-0 w-5 h-5 sm:w-6 sm:h-6 bg-primary-500 text-white rounded-full flex items-center justify-center text-xs sm:text-sm font-bold mt-0.5">
                     ✓
                   </span>
-                  <span className="text-gray-700 ">{item}</span>
+                  <span className="text-sm sm:text-base text-gray-700 ">{item}</span>
                 </li>
               ))}
             </ul>

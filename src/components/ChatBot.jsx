@@ -122,10 +122,10 @@ const ChatBot = () => {
           aria-label="Ouvrir le chat"
         >
           {/* Pulse animation */}
-          <span className="absolute inset-0 rounded-full bg-gradient-to-r from-primary-500 to-emerald-500 animate-ping opacity-30"></span>
+          <span className="absolute inset-0 rounded-full bg-primary-300 animate-ping opacity-40"></span>
 
-          <div className="relative w-16 h-16 bg-gradient-to-r from-primary-600 to-primary-500 rounded-full shadow-2xl flex items-center justify-center hover:scale-110 transition-transform duration-300">
-            <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <div className="relative w-16 h-16 bg-primary-400 rounded-full shadow-2xl flex items-center justify-center hover:scale-110 transition-transform duration-300 hover:bg-primary-500">
+            <svg className="w-8 h-8 text-gray-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
             </svg>
 
@@ -150,8 +150,8 @@ const ChatBot = () => {
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-3">
                 <div className="relative">
-                  <div className="w-12 h-12 bg-gradient-to-br from-primary-500 to-emerald-500 rounded-full flex items-center justify-center shadow-lg">
-                    <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <div className="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center shadow-lg">
+                    <svg className="w-6 h-6 text-gray-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                     </svg>
                   </div>
@@ -194,12 +194,12 @@ const ChatBot = () => {
                 <div
                   className={`max-w-[80%] rounded-2xl p-4 ${
                     message.type === 'user'
-                      ? 'bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-br-sm'
+                      ? 'bg-primary-100 text-gray-900 rounded-br-sm border-2 border-primary-200'
                       : 'bg-white text-gray-800 rounded-bl-sm shadow-md'
                   }`}
                 >
-                  <p className="text-sm leading-relaxed">{message.text}</p>
-                  <span className={`text-xs mt-2 block ${message.type === 'user' ? 'text-white/70' : 'text-gray-400'}`}>
+                  <p className="text-sm leading-relaxed font-medium">{message.text}</p>
+                  <span className={`text-xs mt-2 block text-gray-500`}>
                     {message.timestamp.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}
                   </span>
                 </div>

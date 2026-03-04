@@ -91,15 +91,15 @@ const Contact = () => {
             {/* Social Links */}
             <div className="bg-gray-50 rounded-2xl p-6 border border-gray-100">
               <h3 className="text-lg font-bold text-gray-900 mb-4">Suivez-nous</h3>
-              <div className="flex gap-3">
+              <div className="flex flex-wrap gap-3">
                 {socials.map((social, index) => (
                   <a
                     key={index}
                     href="#"
-                    className="w-12 h-12 bg-gradient-to-br from-primary-500 to-primary-600 hover:from-primary-600 hover:to-primary-700 rounded-xl flex items-center justify-center transition-all duration-300 hover:scale-110 shadow-md hover:shadow-lg"
+                    className="w-11 h-11 sm:w-12 sm:h-12 bg-gray-200 hover:bg-gray-300 rounded-xl flex items-center justify-center transition-all duration-300 hover:scale-110 shadow-md hover:shadow-lg"
                     aria-label={social.name}
                   >
-                    <svg className="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                    <svg className="w-5 h-5 sm:w-6 sm:h-6 text-gray-900" fill="currentColor" viewBox="0 0 24 24">
                       <path d={social.icon} />
                     </svg>
                   </a>
@@ -163,7 +163,7 @@ const Contact = () => {
 
                 <button
                   type="submit"
-                  className="w-full bg-gradient-to-r from-primary-600 to-primary-500 text-white font-semibold py-4 rounded-xl hover:from-primary-700 hover:to-primary-600 transition-all duration-300 hover:shadow-lg hover:scale-105"
+                  className="w-full bg-primary-400 text-gray-900 font-bold py-4 rounded-xl hover:bg-primary-500 transition-all duration-300 hover:shadow-lg hover:scale-105"
                 >
                   Envoyer le message
                 </button>

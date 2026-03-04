@@ -130,13 +130,12 @@ const Header = () => {
           <div className="hidden md:flex items-center gap-3">
             <button
               onClick={() => scrollToSection('contact')}
-              className="relative px-6 py-2.5 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-full font-semibold text-sm overflow-hidden group shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+              className="relative px-6 py-2.5 bg-primary-400 text-gray-900 rounded-full font-bold text-sm overflow-hidden group shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 hover:bg-primary-500"
             >
               <span className="relative z-10 flex items-center gap-2">
                 <span>Nous rejoindre</span>
                 <span className="group-hover:translate-x-1 transition-transform duration-300">→</span>
               </span>
-              <div className="absolute inset-0 bg-gradient-to-r from-primary-700 to-primary-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             </button>
           </div>
 
@@ -148,17 +147,17 @@ const Header = () => {
           >
             <div className="w-6 h-5 flex flex-col justify-between">
               <span
-                className={`w-full h-0.5 bg-gradient-to-r from-primary-600 to-primary-500 rounded-full transition-all duration-300 ${
+                className={`w-full h-0.5 bg-gray-900 rounded-full transition-all duration-300 ${
                   isMenuOpen ? 'rotate-45 translate-y-2' : ''
                 }`}
               />
               <span
-                className={`w-full h-0.5 bg-gradient-to-r from-primary-600 to-primary-500 rounded-full transition-all duration-300 ${
+                className={`w-full h-0.5 bg-gray-900 rounded-full transition-all duration-300 ${
                   isMenuOpen ? 'opacity-0 scale-0' : ''
                 }`}
               />
               <span
-                className={`w-full h-0.5 bg-gradient-to-r from-primary-600 to-primary-500 rounded-full transition-all duration-300 ${
+                className={`w-full h-0.5 bg-gray-900 rounded-full transition-all duration-300 ${
                   isMenuOpen ? '-rotate-45 -translate-y-2' : ''
                 }`}
               />
@@ -194,7 +193,7 @@ const Header = () => {
             {/* Mobile CTA */}
             <button
               onClick={() => scrollToSection('contact')}
-              className="w-full mt-4 px-5 py-3.5 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2"
+              className="w-full mt-4 px-5 py-3.5 bg-primary-400 text-gray-900 rounded-xl font-bold shadow-lg hover:shadow-xl hover:bg-primary-500 transition-all duration-300 flex items-center justify-center gap-2"
             >
               <span>Nous rejoindre</span>
               <span>→</span>

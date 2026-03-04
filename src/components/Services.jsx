@@ -124,17 +124,17 @@ const Services = () => {
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
           }`}
         >
-          <div className="relative bg-gradient-to-r from-primary-50 to-emerald-50 rounded-3xl p-12 text-center overflow-hidden shadow-xl border-2 border-primary-200">
+          <div className="relative bg-gradient-to-r from-primary-50 to-emerald-50 rounded-2xl md:rounded-3xl p-6 sm:p-8 md:p-12 text-center overflow-hidden shadow-xl border-2 border-primary-200">
             <div className="relative z-10">
-              <h3 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 md:mb-4">
                 Rejoignez-nous dans notre mission
               </h3>
-              <p className="text-xl text-gray-700 mb-8 max-w-2xl mx-auto">
+              <p className="text-base sm:text-lg md:text-xl text-gray-700 mb-6 md:mb-8 max-w-2xl mx-auto">
                 Ensemble, nous pouvons créer un impact positif durable sur notre environnement
               </p>
               <button
                 onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                className="bg-primary-600 text-white px-10 py-4 rounded-full font-semibold text-lg hover:bg-primary-700 transition-all duration-300 hover:scale-105 hover:shadow-xl"
+                className="bg-primary-400 text-gray-900 px-8 sm:px-10 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg hover:bg-primary-500 transition-all duration-300 hover:scale-105 hover:shadow-xl"
               >
                 S'engager avec nous
               </button>

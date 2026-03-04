@@ -88,13 +88,12 @@ const CookieBanner = () => {
             <div className="flex flex-col sm:flex-row md:flex-col gap-3">
               <button
                 onClick={handleAccept}
-                className="group relative px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-2xl font-semibold text-sm overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-primary-200 whitespace-nowrap"
+                className="group relative px-6 py-3 bg-primary-400 text-gray-900 rounded-2xl font-bold text-sm overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-xl hover:bg-primary-500 whitespace-nowrap"
               >
                 <span className="relative z-10 flex items-center justify-center gap-2">
                   <span>Accepter tout</span>
                   <span className="group-hover:scale-110 transition-transform">✓</span>
                 </span>
-                <div className="absolute inset-0 bg-gradient-to-r from-primary-700 to-primary-600 opacity-0 group-hover:opacity-100 transition-opacity"></div>
               </button>
 
               <button

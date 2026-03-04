@@ -82,7 +82,7 @@ const Hero = () => {
 
               {/* Title */}
               <h1
-                className={`text-5xl sm:text-6xl lg:text-7xl font-bold text-gray-900 leading-tight transition-all duration-1000 delay-200 ${
+                className={`text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900 leading-tight transition-all duration-1000 delay-200 ${
                   isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
                 }`}
               >
@@ -108,7 +108,7 @@ const Hero = () => {
 
               {/* Subtitle */}
               <p
-                className={`text-xl text-gray-600 leading-relaxed transition-all duration-1000 delay-400 ${
+                className={`text-base sm:text-lg md:text-xl text-gray-600 leading-relaxed transition-all duration-1000 delay-400 ${
                   isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
                 }`}
               >
@@ -117,24 +117,23 @@ const Hero = () => {
 
               {/* CTA Buttons */}
               <div
-                className={`flex flex-col sm:flex-row gap-4 transition-all duration-1000 delay-600 ${
+                className={`flex flex-col sm:flex-row gap-3 sm:gap-4 transition-all duration-1000 delay-600 ${
                   isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
                 }`}
               >
                 <button
                   onClick={() => scrollToSection('actions')}
-                  className="group relative px-8 py-4 bg-gradient-to-r from-primary-600 to-primary-500 text-white rounded-2xl font-semibold text-lg overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-primary-200"
+                  className="group relative px-6 sm:px-8 py-3 sm:py-4 bg-primary-400 text-gray-900 rounded-2xl font-bold text-base sm:text-lg overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:bg-primary-500"
                 >
                   <span className="relative z-10 flex items-center justify-center gap-2">
                     <span>Découvrir nos actions</span>
                     <span className="group-hover:translate-x-1 transition-transform">→</span>
                   </span>
-                  <div className="absolute inset-0 bg-gradient-to-r from-primary-700 to-primary-600 opacity-0 group-hover:opacity-100 transition-opacity"></div>
                 </button>
 
                 <button
                   onClick={() => scrollToSection('contact')}
-                  className="group relative px-8 py-4 bg-white border-2 border-primary-500 text-primary-700 rounded-2xl font-semibold text-lg transition-all duration-300 hover:bg-primary-50 hover:border-primary-600 hover:scale-105 hover:shadow-xl"
+                  className="group relative px-6 sm:px-8 py-3 sm:py-4 bg-white border-2 border-gray-300 text-gray-900 rounded-2xl font-bold text-base sm:text-lg transition-all duration-300 hover:bg-gray-50 hover:border-gray-400 hover:scale-105 hover:shadow-xl"
                 >
                   <span className="flex items-center justify-center gap-2">
                     <span>Nous rejoindre</span>
@@ -147,7 +146,7 @@ const Hero = () => {
 
               {/* Trust Indicators */}
               <div
-                className={`flex flex-wrap items-center gap-6 pt-4 transition-all duration-1000 delay-700 ${
+                className={`flex flex-wrap items-center gap-4 sm:gap-6 pt-4 transition-all duration-1000 delay-700 ${
                   isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
                 }`}
               >
@@ -156,8 +155,8 @@ const Hero = () => {
                   { icon: '⭐', text: '+500 Membres' },
                   { icon: '🎯', text: '25+ Projets' },
                 ].map((item, index) => (
-                  <div key={index} className="flex items-center gap-2 text-sm text-gray-600">
-                    <span className="flex items-center justify-center w-6 h-6 bg-primary-100 text-primary-600 rounded-full text-xs font-bold">
+                  <div key={index} className="flex items-center gap-2 text-xs sm:text-sm text-gray-600">
+                    <span className="flex items-center justify-center w-5 h-5 sm:w-6 sm:h-6 bg-primary-100 text-primary-600 rounded-full text-xs font-bold">
                       {item.icon}
                     </span>
                     <span className="font-medium">{item.text}</span>
@@ -188,14 +187,14 @@ const Hero = () => {
                 </div>
 
                 {/* Floating Stats Cards */}
-                <div className="absolute -left-8 top-1/4 bg-white/90 backdrop-blur-md rounded-2xl p-4 shadow-xl border border-gray-100 animate-float">
-                  <div className="text-3xl font-bold text-primary-600">500+</div>
-                  <div className="text-xs text-gray-600 font-medium">Sensibilisés</div>
+                <div className="absolute -left-4 sm:-left-8 top-1/4 bg-white/90 backdrop-blur-md rounded-xl sm:rounded-2xl p-3 sm:p-4 shadow-xl border border-gray-100 animate-float">
+                  <div className="text-2xl sm:text-3xl font-bold text-primary-600">500+</div>
+                  <div className="text-[10px] sm:text-xs text-gray-600 font-medium">Sensibilisés</div>
                 </div>
 
-                <div className="absolute -right-8 bottom-1/3 bg-white/90 backdrop-blur-md rounded-2xl p-4 shadow-xl border border-gray-100 animate-float" style={{ animationDelay: '0.5s' }}>
-                  <div className="text-3xl font-bold text-primary-600">10+</div>
-                  <div className="text-xs text-gray-600 font-medium">Communautés</div>
+                <div className="absolute -right-4 sm:-right-8 bottom-1/3 bg-white/90 backdrop-blur-md rounded-xl sm:rounded-2xl p-3 sm:p-4 shadow-xl border border-gray-100 animate-float" style={{ animationDelay: '0.5s' }}>
+                  <div className="text-2xl sm:text-3xl font-bold text-primary-600">10+</div>
+                  <div className="text-[10px] sm:text-xs text-gray-600 font-medium">Communautés</div>
                 </div>
               </div>
             </div>
