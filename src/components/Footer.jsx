@@ -77,9 +77,10 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-bold mb-4">Contact</h3>
             <ul className="space-y-2 text-gray-300">
-              <li>Bujumbura, Burundi</li>
-              <li>contact@aed-burundi.org</li>
-              <li>+257 79 XXX XXX</li>
+              <li>152 rue Vallières</li>
+              <li>Val-d'Or (QC) J9P4L3, Canada</li>
+              <li>info@actionenvidev.com</li>
+              <li>+1 581 305 4090</li>
             </ul>
           </div>
         </div>

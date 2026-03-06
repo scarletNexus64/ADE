@@ -97,7 +97,7 @@ const Header = () => {
               <span className="text-xl font-bold bg-gradient-to-r from-gray-900 to-primary-700 bg-clip-text text-transparent">
                 AED
               </span>
-              <span className="text-xs text-gray-500 font-medium">Burundi</span>
+              <span className="text-xs text-gray-500 font-medium">Canada</span>
             </div>
           </div>
 

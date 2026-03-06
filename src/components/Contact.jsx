@@ -37,9 +37,9 @@ const Contact = () => {
   };
 
   const contactInfo = [
-    { icon: '📍', title: 'Adresse', info: 'Bujumbura, Burundi' },
-    { icon: '📧', title: 'Email', info: 'contact@aed-burundi.org' },
-    { icon: '📱', title: 'Téléphone', info: '+257 79 XXX XXX' },
+    { icon: '📍', title: 'Adresse', info: '152 rue Vallières, Val-d\'Or (QC) J9P4L3, Canada' },
+    { icon: '📧', title: 'Email', info: 'info@actionenvidev.com' },
+    { icon: '📱', title: 'Téléphone', info: '+1 581 305 4090' },
   ];
 
   const socials = [

@@ -112,7 +112,7 @@ const Hero = () => {
                   isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
                 }`}
               >
-                Ensemble, construisons un avenir durable pour les générations futures au Burundi et au-delà 🌍
+                Agir ensemble pour protéger l'environnement et promouvoir les saines habitudes de vie au Québec 🌍
               </p>
 
               {/* CTA Buttons */}

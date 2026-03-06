@@ -95,16 +95,16 @@ const About = () => {
 
               <div className="space-y-6">
                 <p className="text-lg text-gray-700 leading-relaxed">
-                  L'<span className="font-bold text-primary-700">Action pour l'Environnement et le Développement (AED)</span> œuvre pour sensibiliser les communautés à l'importance de la préservation de l'environnement et de la lutte contre les changements climatiques.
+                  L'<span className="font-bold text-primary-700">Action pour l'Environnement et le Développement (AED)</span> est un organisme sans but lucratif créé en 2023 au Canada qui a pour mission de contribuer à la protection de l'environnement et la lutte contre les changements climatiques à travers les saines pratiques de vie.
                 </p>
                 <p className="text-lg text-gray-700 leading-relaxed">
-                  Notre approche holistique intègre l'éducation environnementale, la mobilisation communautaire et des actions concrètes sur le terrain pour créer un impact durable.
+                  Notre approche intègre l'éducation environnementale, la mobilisation communautaire et des actions concrètes sur le terrain. Nous travaillons en partenariat avec les citoyens, municipalités, les autres organismes sans but lucratifs et les ministères pour créer un impact durable.
                 </p>
 
                 {/* Stats inline */}
                 <div className="grid grid-cols-1 xs:grid-cols-3 sm:grid-cols-3 gap-4 pt-6 border-t-2 border-primary-100">
                   {[
-                    { value: '2020', label: 'Fondée en' },
+                    { value: '2023', label: 'Fondée en' },
                     { value: '15+', label: 'Partenaires' },
                     { value: '100%', label: 'Engagement' }
                   ].map((stat, index) => (

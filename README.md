@@ -9,7 +9,7 @@
   [![Vite](https://img.shields.io/badge/Vite-7.3.1-646CFF?style=flat&logo=vite)](https://vitejs.dev/)
   [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.2.1-38B2AC?style=flat&logo=tailwind-css)](https://tailwindcss.com/)
 
-  *Un site vitrine moderne pour l'Action pour l'Environnement et le Développement au Burundi*
+  *Un site vitrine moderne pour l'Action pour l'Environnement et le Développement au Canada*
 </div>
 
 ---
@@ -31,10 +31,10 @@
 
 ## 🌍 À propos
 
-Le site web de l'**AED (Action pour l'Environnement et le Développement)** est une plateforme vitrine moderne qui présente les actions et projets de l'organisation pour la protection de l'environnement et le développement durable au Burundi.
+Le site web de l'**AED (Action pour l'Environnement et le Développement)** est une plateforme vitrine moderne qui présente les actions et projets de l'organisation pour la protection de l'environnement et le développement durable au Canada, particulièrement au Québec.
 
 ### Mission
-Sensibiliser les communautés à l'importance de la préservation de l'environnement et de la lutte contre les changements climatiques à travers une approche holistique intégrant l'éducation environnementale, la mobilisation communautaire et des actions concrètes sur le terrain.
+AED est un organisme sans but lucratif créé en 2023 au Canada qui a pour mission de contribuer à la protection de l'environnement et la lutte contre les changements climatiques à travers les saines pratiques de vie. L'objectif principal est de contribuer à la préservation de l'environnement et favoriser le développement durable en partenariat avec les citoyens, municipalités, les autres organismes sans but lucratifs et les ministères.
 
 ---
 
@@ -280,10 +280,11 @@ Ce projet est sous licence **MIT**. Voir le fichier `LICENSE` pour plus de déta
 
 **AED - Action pour l'Environnement et le Développement**
 
-- 🌐 Site web: [En cours de déploiement]
-- 📧 Email: contact@aed-burundi.org
-- 📍 Adresse: Bujumbura, Burundi
-- 📱 Téléphone: +257 79 XXX XXX
+- 🌐 Site web: [https://actionenvidev.com](https://actionenvidev.com)
+- 📧 Email: info@actionenvidev.com
+- 📍 Adresse: 152 rue Vallières, Val-d'Or (QC) J9P4L3, Canada
+- 📱 Téléphone: +1 581 305 4090
+- 📬 Webmail: [https://webmail.actionenvidev.com](https://webmail.actionenvidev.com)
 
 ---
 

@@ -15,12 +15,12 @@ const ChatBot = () => {
   const faqData = [
     {
       question: "Qu'est-ce que l'AED?",
-      answer: "L'AED (Action pour l'Environnement et le Développement) est une organisation qui œuvre pour la protection de l'environnement et le développement durable au Burundi. Nous sensibilisons les communautés à l'importance de préserver notre planète. 🌍",
+      answer: "L'AED (Action pour l'Environnement et le Développement) est un organisme sans but lucratif créé au Canada qui œuvre pour la protection de l'environnement et le développement durable. Nous sensibilisons les communautés à l'importance de préserver notre planète. 🌍",
       keywords: ['aed', 'organisation', 'mission']
     },
     {
       question: "Comment puis-je rejoindre l'AED?",
-      answer: "Vous pouvez nous rejoindre de plusieurs façons: en devenant membre, en participant à nos événements ou en soutenant nos projets. Contactez-nous via notre formulaire de contact ou par email à contact@aed-burundi.org 📧",
+      answer: "Vous pouvez nous rejoindre de plusieurs façons: en devenant membre, en participant à nos événements ou en soutenant nos projets. Contactez-nous via notre formulaire de contact ou par email à info@actionenvidev.com 📧",
       keywords: ['rejoindre', 'membre', 'participer', 'inscription']
     },
     {
@@ -30,7 +30,7 @@ const ChatBot = () => {
     },
     {
       question: "Où êtes-vous situés?",
-      answer: "Nous sommes basés à Bujumbura, au Burundi, mais nos actions touchent plusieurs communautés à travers le pays. 📍",
+      answer: "Nous sommes basés à Val-d'Or, Québec, Canada (152 rue Vallières). Nos actions touchent plusieurs communautés en Abitibi-Témiscamingue et au Québec. 📍",
       keywords: ['localisation', 'adresse', 'situé', 'où']
     },
     {
@@ -50,7 +50,7 @@ const ChatBot = () => {
     },
     {
       question: "Comment vous contacter?",
-      answer: "Vous pouvez nous contacter par email à contact@aed-burundi.org, par téléphone au +257 79 XXX XXX, ou via notre formulaire de contact sur le site. Nous sommes aussi sur les réseaux sociaux! 📱",
+      answer: "Vous pouvez nous contacter par email à info@actionenvidev.com, par téléphone au +1 581 305 4090, ou via notre formulaire de contact sur le site. Nous sommes aussi sur les réseaux sociaux! 📱",
       keywords: ['contact', 'téléphone', 'email', 'joindre']
     }
   ];
